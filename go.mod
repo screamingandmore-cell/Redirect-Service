@@ -1,4 +1,4 @@
-module radar-odonto
+module radar
 
 go 1.26.2
 
